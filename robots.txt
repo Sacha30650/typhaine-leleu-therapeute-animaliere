@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sacha30650.github.io/typhaine-leleu-therapeute-animaliere/sitemap.xml
